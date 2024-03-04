@@ -1,81 +1,45 @@
-# User Requirements Document (URD)
+## Post creation 
 
-## Table of Contents
+Users must be able to create posts containing text, audio, video, and images. 
 
-- [Introduction](#introduction)
-- [User Profiles](#user-profiles)
-- [Use Cases](#use-cases)
-- [Functional Requirements](#functional-requirements)
-- [Non-Functional Requirements](#non-functional-requirements)
-- [Data Requirements](#data-requirements)
-- [User Interface Design](#user-interface-design)
-- [Constraints and Limitations](#constraints-and-limitations)
-- [Assumptions](#assumptions)
-- [Dependencies](#dependencies)
-- [Acceptance Criteria](#acceptance-criteria)
-- [Sign-Off](#sign-off)
-- [Glossary](#glossary)
+ 
 
-## 1. Introduction
+## Privacy options 
 
-- Purpose and scope of the document.
-- Brief overview of the project or system.
+The platform will offer granular privacy controls, allowing users to determine the audience for each post, ranging from private reflections to public showcases, and the ability to share with designated peers or educators. 
 
-## 2. User Profiles
+ 
 
-- Description of different user types.
-- Roles, responsibilities, and specific needs of each user group.
+## Interactivity 
 
-## 3. Use Cases
+Interactive features will be a cornerstone, enabling users to engage in meaningful conversations through comments, fostering a dynamic community of shared learning and support around sustainability topics. 
 
-- Scenarios describing how users interact with the system.
-- Goals, steps, and expected outcomes for each use case.
+ 
 
-## 4. Functional Requirements
+## Content export 
 
-- Detailed descriptions of system functionalities.
-- Derived from use cases, outlining what the system should do.
+There should be functionality for users to export their posts for personal archiving or sharing outside the platform. 
 
-## 5. Non-Functional Requirements
+ 
 
-- Performance, usability, security, and other non-functional requirements.
-- Expectations for system attributes.
+## Ease of use 
 
-## 6. Data Requirements
+The interface must be intuitive, allowing users to navigate, create, and manage content with minimal technical competence. 
 
-- Information about user data interactions.
-- Data formats, storage, retrieval, and security considerations.
+ 
 
-## 7. User Interface Design
+## Accessibility 
 
-- Mockups, wireframes, or design concepts.
-- Visual representation of the user interface.
+The platform should be accessible to all users, including those with disabilities, ensuring compliance with universal design principles. 
 
-## 8. Constraints and Limitations
+ 
 
-- Constraints impacting system development.
-- Legal, budgetary, or technical limitations.
+## Security and privacy 
 
-## 9. Assumptions
+User data must be protected in accordance with relevant data protection regulations, ensuring users' privacy and security online. 
 
-- Assumptions made during requirement gathering.
-- Factors regarding resource availability, infrastructure, etc.
+ 
 
-## 10. Dependencies
+## Documentation and Reflection 
 
-- Dependencies on external systems or projects.
-- Components or factors the system relies on.
-
-## 11. Acceptance Criteria
-
-- Criteria for system acceptance.
-- Derived from functional and non-functional requirements.
-
-## 12. Sign-Off
-
-- Section for stakeholders and users to approve the document.
-- Signature lines for acceptance and agreement.
-
-## 13. Glossary
-
-- Definitions of technical terms or acronyms used in the document.
+The platform should support students in documenting their learning progress and reflections on sustainability, serving as a personal and academic growth tool. 
